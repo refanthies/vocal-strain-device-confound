@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "Code for: Recording-Device Confounds in Vocal Strain Classification of One-Octave Sustained Singing"
+type: software
+license: MIT
+authors:
+  - family-names: Siregar
+    given-names: Refanthi Eunike
+    affiliation: "Universitas Bunda Mulia"
+  - family-names: Heryanto
+    given-names: Hery
+    affiliation: "Universitas Bunda Mulia"
+    email: hheryanto@bundamulia.ac.id
+keywords:
+  - vocal strain
+  - singing voice
+  - recording-device confound
+  - WavLM
+  - leave-one-singer-out cross-validation
