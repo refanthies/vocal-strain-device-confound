@@ -11,7 +11,7 @@ cross-validation (LOSO-CV), and every data-dependent step is fitted on the train
 ## Data
 
 The extracted features and the anonymized metadata are archived on Zenodo:
-**DATASET DOI: (fill in after publishing the dataset on Zenodo)**
+**DATASET DOI: ( https://doi.org/10.5281/zenodo.24553972 )**
 
 | File | Content |
 |---|---|
